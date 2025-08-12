@@ -1,6 +1,6 @@
 # MES Text Extractor
 
-A Python console application to extract text from Circus game .mes script files. This tool is based on the [marcussacana's CircusEditor](https://github.com/marcussacana/CircusEditor) and provides a command-line utility that extracts readable text from .mes files and saves them as plain text files.
+A Python console application to extract text from Circus game .mes script files. This tool is based on [marcussacana's CircusEditor](https://github.com/marcussacana/CircusEditor) and provides a command-line utility that extracts readable text from .mes files and saves them as plain text files.
 
 ## Features
 
