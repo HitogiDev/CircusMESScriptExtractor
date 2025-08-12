@@ -1,0 +1,2 @@
+# Requirements for building executable
+PyInstaller>=5.0.0

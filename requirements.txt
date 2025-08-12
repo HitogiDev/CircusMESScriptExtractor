@@ -1,0 +1,14 @@
+# MES Extractor Requirements
+# This tool uses only Python standard library modules, so no additional packages are required.
+# However, if you want to add more features, you might want these packages:
+
+# For better text encoding detection:
+# chardet>=5.0.0
+
+# For progress bars when processing many files:
+# tqdm>=4.65.0
+
+# For more advanced CLI features:
+# click>=8.0.0
+
+# For now, the tool works with just Python 3.6+ standard library
