@@ -1,6 +1,6 @@
 # MES Text Extractor
 
-A Python console application to extract text from Circus game .mes script files. This tool converts the original C# CircusEditor into a command-line utility that extracts readable text from .mes files and saves them as plain text files.
+A Python console application to extract text from Circus game .mes script files. This tool is based on the [marcussacana's CircusEditor](https://github.com/marcussacana/CircusEditor) and provides a command-line utility that extracts readable text from .mes files and saves them as plain text files.
 
 ## Features
 
@@ -174,30 +174,9 @@ python create_test_file.py
 python mes_extractor.py sample.mes
 ```
 
-## Differences from Original C# Version
-
-| Feature | C# Original | Python Version |
-|---------|-------------|----------------|
-| Interface | GUI (Windows Forms) | Command-line |
-| Text editing | Interactive editing | Extract-only |
-| File handling | Single file | Single file or batch |
-| Output | Modified .mes files | Plain text files |
-| Platform | Windows only | Cross-platform |
-
-## Error Handling
-
-The tool handles various error conditions:
-
-- Invalid MES file format
-- Corrupted or unreadable files
-- Text encoding errors
-- Missing input files/directories
-
-Errors are reported with descriptive messages, and the tool continues processing other files when working with directories.
-
 ## Limitations
 
-- Extract-only (cannot modify or rebuild MES files)
+- Extract-only (cannot modify or rebuild MES files, though is is planned in the future)
 - May not work with all MES file variants
 - Text filtering is based on common patterns and may need adjustment for specific games
 
@@ -213,12 +192,6 @@ If you encounter MES files that don't work properly with this tool, please:
 
 This tool is based on the original CircusEditor C# code and is provided for educational and research purposes.
 
-## Original Credits
+## Credits
 
 Based on the CircusEditor by marcussacana, which supports MES script editing for various Circus games.
-
----
-
-## Original CircusEditor v0.9.4
-
-Can translate Circus Engine .MES Scripts
